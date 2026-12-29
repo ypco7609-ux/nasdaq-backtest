@@ -11,7 +11,7 @@ A free, single-page browser backtest tool for Nasdaq portfolios (TQQQ, QQQI, QQQ
 - `index.html` — 백테스트 화면 (단일 파일, React 번들 인라인)
 - `data/prices.json` — 13종목 조정종가·배당 압축 데이터 (Yahoo Finance 기준, 매일 갱신)
 - `update_prices.py` — Yahoo Finance에서 조정종가를 받아 `data/prices.json`을 다시 만드는 스크립트
-- `.github/workflows/update_prices.yml` — 매일 KST 06:30(UTC 21:30, 월~금) 자동 갱신 워크플로
+- `.github/workflows/update_prices.yml`(저장소 관리자가 추가하면 활성) — 매일 KST 06:30(UTC 21:30, 월~금) 자동 갱신 워크플로
 - `blacksmith-dwarf/` — 별도 게임(대장장이 난쟁이)
 
 ## 면책 / Disclaimer
