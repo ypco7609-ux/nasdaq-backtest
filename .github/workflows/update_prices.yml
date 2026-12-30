@@ -2,7 +2,7 @@ name: Update prices (Yahoo daily close)
 
 on:
   schedule:
-    - cron: '30 21 * * 1-5'
+    - cron:  '0 5 * * 2-6'
   workflow_dispatch: {}
 
 permissions:
